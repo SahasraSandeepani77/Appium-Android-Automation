@@ -30,36 +30,68 @@ Appium/
 │   └── ApiDemos.apk
 │
 ├── src/
+│   │
 │   ├── main/
+│   │   ├── java/
+│   │   │   └── org/
+│   │   │       └── example/
+│   │   │           └── Main.java
+│   │   │
+│   │   └── resources/
+│   │       └── screenshots/
+│   │           └── Accessibility.png
+│   │
 │   └── test/
 │       └── java/
 │           ├── Take_Screenshorts.java
 │           ├── Test_Appium_App.java
 │           ├── Test_Phone_Setting.java
-│           └── Test_Phone_Sms.java
+│           ├── Test_Phone_Sms.java
+│           └── ChangeOrientation.java
 │
+├── target/
 ├── .gitignore
 ├── pom.xml
 └── README.md
-```
 
 ## Test Scenarios
 
-### 1. Screenshot Capturing
+1. Screenshot Capturing
 - Capture screenshots during Android automation execution.
-- Save screenshots for testing and debugging purposes.
-
-### 2. Android Application Automation
-- Launch and interact with the Android application.
-- Automate application functionalities using Appium.
-
-### 3. Phone Settings Automation
+- Save screenshots for testing 
+  
+2. Android Application Automation
+- Launch and interact with Android applications.
+- Automate application navigation using Accessibility ID.
+- Perform basic application interaction using Appium.
+  
+3. Phone Settings Automation
 - Open Android phone settings.
-- Perform automated interactions with phone settings.
-
-### 4. SMS Automation
+- Automate Airplane Mode functionality.
+- Verify settings changes using explicit waits and assertions.
+  
+4. SMS Automation
 - Perform SMS-related automation scenarios.
-- Practice interacting with Android messaging functionality.
+- Send test SMS messages using Appium mobile commands.
+  
+5. Screen Orientation Automation
+- Retrieve the current device screen orientation.
+- Change screen orientation from Portrait to Landscape.
+- Verify orientation changes using Appium.
+  
+6. Mobile Element Inspection
+- Inspect Android UI elements using Appium Inspector.
+- Identify element attributes and locators.
+- Explore the UI hierarchy for element identification.
+  
+7. Version Control & Collaboration
+- Manage project code using Git and GitHub.
+- Perform commit and push operations.
+- Maintain project updates through GitHub.
+  
+8. CI/CD – GitHub Actions
+- Explore GitHub Actions workflow integration.
+- Practice automating project workflows.
 
 ## Application Under Test
 
