@@ -30,7 +30,16 @@ Appium/
 │   └── ApiDemos.apk
 │
 ├── src/
+│   │
 │   ├── main/
+│   │   ├── java/
+│   │   │   └── org/
+│   │   │       └── example/
+│   │   │           └── Main.java
+│   │   │
+│   │   └── resources/
+│   │       └── screenshots/
+│   │           └── Accessibility.png
 │   │
 │   └── test/
 │       └── java/
@@ -40,10 +49,10 @@ Appium/
 │           ├── Test_Phone_Sms.java
 │           └── ChangeOrientation.java
 │
+├── target/
 ├── .gitignore
 ├── pom.xml
 └── README.md
-```
 
 ## Test Scenarios
 
