@@ -49,7 +49,7 @@ Appium/
 
 1. Screenshot Capturing
 - Capture screenshots during Android automation execution.
-- Save screenshots for testing and debugging purposes.
+- Save screenshots for testing 
   
 2. Android Application Automation
 - Launch and interact with Android applications.
